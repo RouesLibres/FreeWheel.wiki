@@ -24,7 +24,7 @@ Quick reference:
 
 ## Using FASTBuild
 
-Unless you are working on a small project or isolated module, it's preferable to use a distributed compilation method when building Unreal projects. At Epic they are running Incredibuild (also called XGE in the *UnrealBuildTool*), but there's a free alternative that's easy to setup; [FASTBuild](https://www.fastbuild.org/). However the official FBuild release doesn't work with the Unreal code so we need to use a [fork](https://github.com/VicentChen/fastbuild-ue4.26.2) made for UE 4.26 that works perfectly with UE5 Early Access 2. Follow the instructions on the readme page to build it and keep in mind that:
+Unless you are working on a small project or isolated module, it's preferable to use a distributed compilation method when building Unreal code. At Epic they are running Incredibuild (also called XGE in the *UnrealBuildTool*), but there's a free alternative that's easy to setup; [FASTBuild](https://www.fastbuild.org/). However the official FBuild release doesn't work with the Unreal code so we need to use a [fork](https://github.com/VicentChen/fastbuild-ue4.26.2) made for UE 4.26 that works perfectly with UE5 Early Access 2. Follow the instructions on the readme page to build it and keep in mind that:
 
 * It's meant to be running in a `x64 Native Tools Command Prompt for VS 2019`.
 * The configuration was made for an older version of VS 2019, so you might have to remove the `'$Root$/msvcp140_atomic_wait.dll' // Required circa 16.8.3 (14.28.29333)` line from `<FASTBuildRepo>\External\SDK\VisualStudio\VS2019.bff` since this file doesn't exist anymore.
