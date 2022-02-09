@@ -22,6 +22,12 @@ Quick reference:
 * [UFUNCTION() Specifiers](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/GameplayArchitecture/Functions/Specifiers/)
 * [String Handling](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/StringHandling/)
 
+## Cross-Compiling for Linux
+
+The [Cross-Compiling for Linux](https://docs.unrealengine.com/4.27/en-US/SharingAndReleasing/Linux/GettingStarted/) page has download links for the Clang toolchain that's used by Unreal. The UE5 Early Access 2 code is currently using `v17 (clang-10.0.1-based)` so that's the one you need to install. If you have multiple versions, just make sure that `LINUX_MULTIARCH_ROOT` points to the right root while using Unreal.
+
+Once the Clang toolchain is installed, you'll have to `GenerateProjectFiles` on the Unreal source and build the editor. This will give you access to Linux when selecting the supported platforms of your projects. Once you add Linux, make sure to right-click on the `.uproject` and do `Generate Visual Studio project files` so the Linux targets are added.
+
 ## Using FASTBuild
 
 Unless you are working on a small project or isolated module, it's preferable to use a distributed compilation method when building Unreal code. At Epic they are running Incredibuild (also called XGE in the *UnrealBuildTool*), but there's a free alternative that's easy to setup; [FASTBuild](https://www.fastbuild.org/). However the official FBuild release doesn't work with the Unreal code so we need to use a [fork](https://github.com/VicentChen/fastbuild-ue4.26.2) made for UE 4.26 that works perfectly with UE5 Early Access 2. Follow the instructions on the readme page to build it and keep in mind that:
