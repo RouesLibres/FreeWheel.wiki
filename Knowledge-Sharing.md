@@ -5,7 +5,7 @@
 * Pigment mixing for digital painting: https://www.youtube.com/watch?v=_qa5iWdfNKg, https://scrtwpns.com/mixbox
 
 ### # Math
-* Freya's expanded math library (curves & splines, intersections, helpers, etc.): https://github.com/FreyaHolmer/Mathfs/tree/dev
+* Freya's expanded math library (curves & splines, intersections, helpers, etc.): [link](https://github.com/FreyaHolmer/Mathfs/tree/dev)
 * Calculus made easy (online book): http://calculusmadeeasy.org
 
 
