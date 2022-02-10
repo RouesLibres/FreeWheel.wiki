@@ -1,7 +1,8 @@
 ### # General Tech
 * Some programming blogs to consider reading: http://danluu.com/programming-blogs
-* How things work, with interactive illustrations: [Bartosz Ciechanowski Blog](https://ciechanow.ski/archives/)
+* How things work, with interactive illustrations: [Bartosz Ciechanowski Blog](https://ciechanow.ski/archives)
 * My approach to optimization: [blog post](https://medium.com/@jasonbooth_86226/my-approach-to-optimization-bfcafc1f8768)
+* Computer latency: 1977-2017 (Dan Luu): [blog post](https://danluu.com/input-lag)
 
 ### # Procedural generation, shaders & graphics
 * Pigment mixing for digital painting: [video presentation](https://www.youtube.com/watch?v=_qa5iWdfNKg), [product page](https://scrtwpns.com/mixbox)
@@ -22,5 +23,7 @@
 
 ### # Business
 * Wisdom and perspective for early stage entrepreneurs and innovators: [podcast](https://eiexchange.com/content/learn-from-leaders-developing-an-idea)
+* On Amazon leadership principles and company culture: [blog post](https://medium.com/geekculture/my-amazon-reptilian-brain-86607f0e7193)
+* Zero to One: Notes on Startups, or How to Build the Future: [book](https://www.amazon.ca/Zero-One-Notes-Startups-Future/dp/0804139296)
 
 
