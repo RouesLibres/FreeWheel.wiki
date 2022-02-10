@@ -8,7 +8,7 @@
 * Pigment mixing for digital painting: [video presentation](https://www.youtube.com/watch?v=_qa5iWdfNKg), [product page](https://scrtwpns.com/mixbox)
 * Implementing a GPU-driven debug line renderer: [link](https://www.gijskaerts.com/wordpress/?p=190)
 * When to make LODs: [blog post](https://medium.com/@jasonbooth_86226/when-to-make-lods-c3109c35b802)
-* Literature review of Neural Radiance Fields in rendering: [blog post](https://dellaert.github.io/NeRF)
+* **Literature review of Neural Radiance Fields in rendering**: [blog post](https://dellaert.github.io/NeRF)
 * Neural Stanford Bunny: [shadertoy](https://www.shadertoy.com/view/wtVyWK)
 
 ### # Math
