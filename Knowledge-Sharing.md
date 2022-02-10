@@ -1,7 +1,7 @@
 # General Tech
 * Some programming blogs to consider reading: http://danluu.com/programming-blogs
 
-# Procedural generation, shaders & graphics tech
+# Procedural generation, shaders & graphics
 * Pigment mixing for digital painting: https://www.youtube.com/watch?v=_qa5iWdfNKg, https://scrtwpns.com/mixbox
 
 # Math
