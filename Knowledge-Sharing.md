@@ -1,6 +1,6 @@
 ### # General Tech
 * Some programming blogs to consider reading: http://danluu.com/programming-blogs
-* How things work, with interactive illustrations: [Bartosz Ciechanowski Blog](https://ciechanow.ski)
+* How things work, with interactive illustrations: [Bartosz Ciechanowski Blog](https://ciechanow.ski/archives/)
 
 ### # Procedural generation, shaders & graphics
 * Pigment mixing for digital painting: [video presentation](https://www.youtube.com/watch?v=_qa5iWdfNKg), [product page](https://scrtwpns.com/mixbox)
