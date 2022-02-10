@@ -12,7 +12,7 @@
 
 ### # Procedural generation, shaders & graphics
 * **Literature review of Signed Distance Fields (SDF)**: [link](https://github.com/CedricGuillemet/SDF)
-* **Literature review of Neural Radiance Fields in rendering**: [blog post](https://dellaert.github.io/NeRF)
+* Literature review of Neural Radiance Fields in rendering: [blog post](https://dellaert.github.io/NeRF)
 * Everything about hexagonal grids: [link](https://www.redblobgames.com/grids/hexagons)
 * Dual grid tiling by Oskar Stålberg: [Twitter post](https://twitter.com/OskSta/status/1448248658865049605)
 * Pigment mixing for digital painting: [video presentation](https://www.youtube.com/watch?v=_qa5iWdfNKg), [product page](https://scrtwpns.com/mixbox)
