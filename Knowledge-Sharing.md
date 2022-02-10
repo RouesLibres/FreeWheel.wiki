@@ -6,6 +6,7 @@
 
 ### # Math
 * Freya's expanded math library (curves & splines, intersections, helpers, etc.): https://github.com/FreyaHolmer/Mathfs/tree/dev
+* Calculus made easy (online book): http://calculusmadeeasy.org
 
 
 ### # Metaverse
