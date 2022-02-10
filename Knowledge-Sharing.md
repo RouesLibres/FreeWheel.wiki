@@ -1,5 +1,5 @@
 ### # General Tech
-* Some programming blogs to consider reading: http://danluu.com/programming-blogs
+* Some programming blogs to consider reading: [list](http://danluu.com/programming-blogs)
 * How things work, with interactive illustrations: [Bartosz Ciechanowski Blog](https://ciechanow.ski/archives)
 * My approach to optimization: [blog post](https://medium.com/@jasonbooth_86226/my-approach-to-optimization-bfcafc1f8768)
 * Computer latency: 1977-2017 (Dan Luu): [blog post](https://danluu.com/input-lag)
@@ -8,6 +8,8 @@
 * Pigment mixing for digital painting: [video presentation](https://www.youtube.com/watch?v=_qa5iWdfNKg), [product page](https://scrtwpns.com/mixbox)
 * Implementing a GPU-driven debug line renderer: [link](https://www.gijskaerts.com/wordpress/?p=190)
 * When to make LODs: [blog post](https://medium.com/@jasonbooth_86226/when-to-make-lods-c3109c35b802)
+* Literature review of Neural Radiance Fields in rendering: [blog post](https://dellaert.github.io/NeRF)
+* Neural Stanford Bunny: [shadertoy](https://www.shadertoy.com/view/wtVyWK)
 
 ### # Math
 * Freya's expanded math library (curves & splines, intersections, helpers, etc.): [github](https://github.com/FreyaHolmer/Mathfs/tree/dev)
