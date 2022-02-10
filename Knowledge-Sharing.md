@@ -12,7 +12,7 @@
 * Everything about hexagonal grids: [link](https://www.redblobgames.com/grids/hexagons)
 * Dual grid tiling by Oskar Stålberg: [twitter post](https://twitter.com/OskSta/status/1448248658865049605)
 * When to make LODs: [blog post](https://medium.com/@jasonbooth_86226/when-to-make-lods-c3109c35b802)
-* Literature review of Signed Distance Fields (SDF): [link](https://github.com/CedricGuillemet/SDF)
+* **Literature review of Signed Distance Fields (SDF)**: [link](https://github.com/CedricGuillemet/SDF)
 * **Literature review of Neural Radiance Fields in rendering**: [blog post](https://dellaert.github.io/NeRF)
 * Neural Stanford Bunny: [shadertoy](https://www.shadertoy.com/view/wtVyWK)
 
