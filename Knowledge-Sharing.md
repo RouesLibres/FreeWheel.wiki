@@ -1,10 +1,11 @@
 # General Tech
 * Some programming blogs to consider reading: http://danluu.com/programming-blogs
 
-# Procedural generation & graphics
-
+# Procedural generation, shaders & graphics tech
+* Pigment mixing for digital painting: https://www.youtube.com/watch?v=_qa5iWdfNKg, https://scrtwpns.com/mixbox
 
 # Math
+* Freya's expanded math library (curves & splines, intersections, helpers, etc.): https://github.com/FreyaHolmer/Mathfs/tree/dev
 
 
 # Metaverse
